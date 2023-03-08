@@ -1,6 +1,9 @@
 Our server stuff: 
  * a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. This is not functional at the moment.
- * **Managed postgres database from UiO** dbpg-gbif-prod.uio.no (credentials in lastpass)
+ * **data.gbif.uio.no** (129.240.121.62) - VM running RHEL 7.3 - our database server, runs:
+   * MySQL/MariaDB (for specify databases and some IPT datasets)
+   * Postgres server for our postgres databases, location is /gbif/pgdata/11/data/, not /var/lib/pgsql/11
+   * Lighttpd (now offline), hosted the old Dugnad portal (currently offline), old resolver (now removed), and Lars Erik's data exports to GGBN (now removed)
  * **github pages** - Some github repos are client side only, so they are just hosted using github pages
  * **nhm-ala01.uio.no** (129.240.121.90) - VM running RHEL 7.3 - our web server << soon to be replaced with digital ocean 
    * Contains all web apps requiring server side processing - on docker containers
@@ -18,6 +21,7 @@ See https://www.gbif.no/services/ for public list. Simple webpages are deployed 
 |-----------------------------|-----------|---------------------------------------------------------------------------------------------|----------------------------------------|--------------------------------------------|
 | IPT                         | Web server - Docker    | Primary production IPT                                                                      | ipt.gbif.no, static assets: static.gbif.no/ipt-specimens         | https://github.com/gbif-norway/ipt         |
 | Test IPT                    | Web server - Docker    | Test IPT                                                                                    | ipt-test.gbif.no    | https://github.com/gbif-norway/ipt-test    |
+| Biodata IPT                 | Web server - Docker    | IPT used for the Biodata project                                                            | ipt-biodata.gbif.no | https://github.com/gbif-norway/ipt-biodata |
 
 ## Non-IPT Services
 | Name                   | Hosted on              | Description                                                                                                                                                                                                                                           | URL                                                   | Git                                                      |
