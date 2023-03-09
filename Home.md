@@ -26,6 +26,7 @@ Note that in order for a dataset to import into **Artskart** the project name sh
  * Kubernetes cluster in Digital Ocean for running most applications, including multiple instances of the IPT
  * Sigma2 NIRD storage - minio bucket https://storage.gbif-no.sigma2.no/minio/
    * Stores IPT images, IPT data directory backups and some other ad hoc things
+   * This is the main image storage system. For thumbnails, caching and image manipulation, we have an account with imagekit cdn (see LastPass). So now we can construct URLs like e.g. https://ik.imagekit.io/gbifnorway/tj/Khatlon/5d8a2240-bb23-4b46-aab7-7ac9ac4f9750.jpg?tr=w-800,h-400,fo-bottom
 
 # List of services
 See https://www.gbif.no/services/ for public list. 
