@@ -1,3 +1,15 @@
+# Data publication processes
+MUSIT is a museum and herbarium collection management system currently used by most academic institutions in Norway. MUSIT datasets are on the main ipt (ipt.gbif.no) and are published regularly (daily, weekly or monthly). The MUSIT developers created some Oracle database views for each collection, which the main IPT connects to directly. This requires the ojdbc8 driver, present in this branch https://github.com/gbif-norway/ipt-s3/pull/4/files.
+
+Corema is another collection management system, used by the DNA bank at NHM, UiO. It creates ready mapped darwin core text files which are copied to the IPT [TODO]
+
+Ad hoc datasets should be archived directly into Zenodo. 
+* The metadata published to GBIF should link to the Zenodo archive, and the Zenodo archive should link back to the DOI provided to the dataset by GBIF. 
+* Add any datasets archived to the GBIF-Norway group.
+* Use the helpdesk@gbif.no account to upload datasets so they are not linked to your personal account. 
+* NB! New versions of source data updated in the IPT should also be updated in Zenodo
+
+
 # Services
  * a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. This is not functional at the moment.
  * Managed postgres database from UiO dbpg-gbif-prod.uio.no (credentials in lastpass)
@@ -10,6 +22,8 @@
    * View docker containers (located in /media/docker-www) with `docker container ls` and the same `docker image ls` for images. 
    * Runs the resolver service and the annotater api
  * Kubernetes cluster in Digital Ocean for running most applications, including multiple instances of the IPT
+ * Sigma2 NIRD storage - minio bucket https://storage.gbif-no.sigma2.no/minio/
+   * Stores IPT images, IPT data directory backups and some other ad hoc things
 
 # List of services
 See https://www.gbif.no/services/ for public list. 
