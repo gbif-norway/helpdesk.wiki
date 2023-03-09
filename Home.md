@@ -10,6 +10,7 @@ Ad hoc datasets should be archived directly into Zenodo.
 * Use the helpdesk@gbif.no account to upload datasets so they are not linked to your personal account. 
 * NB! New versions of source data updated in the IPT should also be updated in Zenodo
 
+Note that in order for a dataset to import into **Artskart** the project name should be in datasetName. You will also need to manually notify Artsdatabanken that a new dataset has been added which should be included in Artskart, although this is supposed to be automated in the future.
 
 # Services
  * a Raspberry Pi raspberrypi.local used for running an IPT for GBIF IPT training in remote areas with limited internet access. This is not functional at the moment.
