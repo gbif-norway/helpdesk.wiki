@@ -28,8 +28,8 @@ Note that in order for a dataset to import into **Artskart** the project name sh
    * Stores IPT images, IPT data directory backups and some other ad hoc things
    * This is the main image storage system. For thumbnails, caching and image manipulation, we have an account with imagekit cdn (see LastPass). So now we can construct URLs like e.g. https://ik.imagekit.io/gbifnorway/tj/Khatlon/5d8a2240-bb23-4b46-aab7-7ac9ac4f9750.jpg?tr=w-800,h-400,fo-bottom
 
-# List of services
+## List of services
 See https://www.gbif.no/services/ for public list. 
 
 ## IPT Services
-All IPT services are built using https://github.com/gbif-norway/ipt-s3 and are hosted using https://github.com/gbif-norway/infrastructure/tree/main/helm/ipt-s3 this helm chart. In order to upgrade, change the version number of the base image in the Dockerfile on https://github.com/gbif-norway/ipt-s3, rebuild the image, push to dockerhub, and apply the helm chart again.
+All IPT services are built using https://github.com/gbif-norway/ipt-s3 and are hosted using https://github.com/gbif-norway/infrastructure/tree/main/helm/ipt-s3 this helm chart. In order to upgrade, change the version number of the base image in the Dockerfile on https://github.com/gbif-norway/ipt-s3, rebuild the image, push to dockerhub, and apply the helm chart again. More instructions are in the README.mds in each repo.
