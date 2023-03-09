@@ -1,4 +1,5 @@
-# Data publication processes
+# Data publication sources
+
 MUSIT is a museum and herbarium collection management system currently used by most academic institutions in Norway. MUSIT datasets are on the main ipt (ipt.gbif.no) and are published regularly (daily, weekly or monthly). The MUSIT developers created some Oracle database views for each collection, which the main IPT connects to directly. This requires the ojdbc8 driver, present in this branch https://github.com/gbif-norway/ipt-s3/pull/4/files.
 
 Corema is another collection management system, used by the DNA bank at NHM, UiO. It creates ready mapped darwin core text files which are copied to the IPT [TODO]
