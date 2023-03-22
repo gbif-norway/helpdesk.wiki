@@ -1,0 +1,3 @@
+**IPT**: Integrated Publishing Toolkit. The primary platform for sharing compatible biodiversity datasets with the GBIF network. Designed for interoperability, the IPT enables the publishing of content in databases, Microsoft Excel spreadsheets, or text files using the open Darwin Core and Ecological Metadata Language standards. [www.gbif.org/ipt](http://www.gbif.org/ipt)
+
+**ROR**: The Research Organization Registry. A global, community-led registry of open persistent identifiers for research organizations. ROR makes it easy for anyone or any system to disambiguate institution names and connect research organizations to researchers and research outputs. [www.ror.org](http://www.ror.org/)
