@@ -17,7 +17,7 @@ which are displayed in the Living Norway hosted portal based on this criteria (d
 https://data.livingnorway.no/
 https://github.com/gbif/hp-living-norway
 
-### Personal identifiers for people
+### Identifiers for people
 
 We strongly recommend publishing data with populated `recordedByID` and `identifiedByID` fields. This will allow us to unambiguously credit and link people to specimens they have collected and identified.
 
