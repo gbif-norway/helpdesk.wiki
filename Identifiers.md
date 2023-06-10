@@ -20,3 +20,11 @@ https://github.com/gbif/hp-living-norway
 ### Personal identifiers for people
 
 We strongly recommend publishing data with populated `recordedByID` and `identifiedByID` fields. This will allow us to unambiguously credit and link people to specimens they have collected and identified.
+
+### Specimen identifiers
+
+GBIF Norway recommends minting UUIDs as physical collection specimen identifiers of the form `urn:uuid:[UUID]`, and we create machine-resolvable end-point for such identifiers published by Norwegian data publishers through GBIF. Example: http://purl.org/gbifnorway/id/beb50f26-ac81-4b75-8f13-c6570302c68b --> https://resolver.gbif.no/beb50f26-ac81-4b75-8f13-c6570302c68b/
+
+* See also the [CETAF identifier guide here](https://cetafidentifiers.biowikifarm.net/wiki/Main_Page).
+* DiSSCo provides solutions for minting four types of PID records: Handle records, DOI records, Digital Specimen records, and Botany Specimen records. See the [DiSSCo Handle Manager repository on GitHub](https://github.com/DiSSCo/handle-manager).
+
