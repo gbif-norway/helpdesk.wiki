@@ -4,7 +4,7 @@ Wherever possible, GBIF Norway aligns scientific Norwegian data publishers with 
 * [ROR](https://ror.org/) - the Research Organization Registry is a community-led project to develop an open, sustainable, usable, and unique identifier for every research organization in the world.
 * [GRID](https://www.grid.ac/) - the Global Research Identifier Database is a free and openly available global database of research-related organisations
 
-If a scientific organisation does not have either a ROR or GRID ID, we encourage them to get one. We can determine which department/museum/herbarium is responsible for the data by linking the dataset to a collection in [GRSciCol](https://www.gbif.org/grscicoll/collection/search), via collectionID. 
+If a scientific organisation does not have either a ROR or GRID ID, we encourage them to get one. We can determine which department/museum/herbarium is responsible for the data by linking the dataset to a collection in [GRSciColl](https://www.gbif.org/grscicoll/collection/search), via collectionID. 
 
 When we have datasets which have different institutions, but should be collectively grouped together (e.g. the Nansen Legacy Project datasets), we advise assigning them to a "network", see https://ipt.gbif.org/manual/en/ipt/2.6/manage-resources#networks. We can also assign a dataset to a network directly in the GBIF Registry
 https://registry.gbif.org/network/search. The ProjectID field is not the best solution, as it doesn't integrate well with the GBIF search and hosted portals. 
