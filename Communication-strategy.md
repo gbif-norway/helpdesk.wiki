@@ -7,7 +7,7 @@
 # Social Media
 
 * Instagram: https://www.instagram.com/gbifnorway/
-* Blue Sky: <to be added>
+* BlueSky: https://bsky.app/profile/gbifnorway.bsky.social
 * YouTube: https://www.youtube.com/@gbifnorway640
 * GitHub: https://github.com/gbif-norway
 * OSF: https://osf.io/rwctg/
